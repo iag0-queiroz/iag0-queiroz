@@ -1,23 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180" role="img" aria-labelledby="title desc">
   <title id="title">Iago Queiroz - Engenharia de Dados</title>
-  <desc id="desc">Cabeçalho editorial escuro com nome, foco profissional, hachuras e lagarto em xilogravura.</desc>
+  <desc id="desc">Cabeçalho curto em tinta escura, hachuras claras e um lagarto verde.</desc>
   <defs>
-    <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
-      <line x1="0" y1="0" x2="0" y2="12" stroke="#F1E4C8" stroke-width="2" opacity=".10"/>
+    <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#F1E4C8" stroke-width="2" opacity=".09"/>
     </pattern>
   </defs>
-  <rect width="900" height="240" fill="#181713"/>
-  <rect x="16" y="16" width="868" height="208" fill="url(#hatch)" stroke="#F1E4C8" stroke-width="5"/>
-  <rect x="16" y="16" width="18" height="208" fill="#769B45"/>
-  <path d="M34 58H884" stroke="#F1E4C8" stroke-width="3" stroke-dasharray="8 7"/>
-  <text x="58" y="42" fill="#C3D65A" font-family="'Courier New', monospace" font-size="12" font-weight="700" letter-spacing="3">CADERNO TÉCNICO / 2026</text>
-  <text x="58" y="137" fill="#F1E4C8" font-family="Georgia, 'Times New Roman', serif" font-size="61" font-weight="700">IAGO QUEIROZ</text>
-  <text x="62" y="173" fill="#769B45" font-family="'Courier New', monospace" font-size="21" font-weight="700" letter-spacing="2">ENGENHARIA DE DADOS</text>
-  <text x="62" y="202" fill="#F1E4C8" font-family="'Courier New', monospace" font-size="13" font-weight="700" letter-spacing="1">PYTHON · SQL · FTC · FRC · UFMA</text>
-  <g transform="translate(720 76)" fill="#769B45" stroke="#F1E4C8" stroke-width="5" stroke-linejoin="round">
-    <path d="M54 62C38 46 38 22 58 12c16-8 40 2 44 20 4 18-10 34-28 36-8 1-16-2-20-6Z"/>
-    <path d="M58 66c-18 8-34 24-48 48h28l14-22 14 22h28c-12-24-24-40-36-48Z"/>
-    <path d="M44 46l-22 8-14-10 26-6ZM76 46l22 8 14-10-26-6Z"/>
-    <circle cx="61" cy="28" r="4" fill="#F1E4C8" stroke="none"/>
+  <rect width="900" height="180" fill="#181713"/>
+  <rect x="14" y="14" width="872" height="152" fill="url(#hatch)" stroke="#F1E4C8" stroke-width="4"/>
+  <rect x="14" y="14" width="14" height="152" fill="#769B45"/>
+  <path d="M28 52H886" stroke="#F1E4C8" stroke-width="2" stroke-dasharray="7 7"/>
+  <text x="48" y="34" fill="#C3D65A" font-family="'Courier New', monospace" font-size="11" font-weight="700" letter-spacing="2">CADERNO TÉCNICO</text>
+  <text x="48" y="112" fill="#F1E4C8" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="700">IAGO QUEIROZ</text>
+  <text x="50" y="143" fill="#769B45" font-family="'Courier New', monospace" font-size="16" font-weight="700" letter-spacing="1">ENGENHARIA DE DADOS · PYTHON · SQL</text>
+  <g transform="translate(748 50)" fill="#769B45" stroke="#F1E4C8" stroke-width="4" stroke-linejoin="round">
+    <path d="M42 44C26 30 26 10 44 4c16-5 34 5 38 21 4 16-8 31-24 33-8 1-13-5-16-14Z"/>
+    <path d="M46 58c-14 8-26 22-34 38h22l10-18 12 18h22c-10-20-20-31-32-38Z"/>
+    <path d="M34 35l-18 6-10-8 20-4ZM62 35l18 6 10-8-20-4Z"/>
+    <circle cx="48" cy="17" r="3" fill="#F1E4C8" stroke="none"/>
   </g>
 </svg>
