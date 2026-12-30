@@ -1,43 +1,57 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-header-dark.svg">
-  <img alt="Iago Queiroz - Engenharia de Dados" src="./assets/profile-header-light.svg">
+  <img alt="Iago Queiroz | Caderno técnico de dados e tecnologia" src="./assets/profile-header-light.svg">
 </picture>
 
-**Estudante de Ciência da Computação na UFMA** · São Luís, Maranhão
-
-Construo projetos de dados com Python e SQL.<br>
-Levo a lógica da robótica competitiva para problemas que pedem método, testes e decisões claras.
+Estudante de Ciência da Computação na UFMA, em São Luís.<br>
+Construo projetos de dados e tecnologia com Python, SQL e desenvolvimento web.<br>
+Trago da robótica competitiva a prática de testar, analisar e trabalhar em equipe.
 
 ## Projetos
 
-### [PortMind - Pipeline de Dados](https://portfolio-novo-psi.vercel.app/#projetos)
+### [Pipeline local de extração de laudos ECO](https://github.com/iag0-queiroz/pesquisa-dmv-data-pipeline)
 
-**Problema:** transformar sinais hidráulicos simulados em ocorrências e alertas.<br>
-**Meu papel:** pipeline, telemetria simulada e detecção de anomalias.<br>
-**Stack:** Python, SQL, EPANET/WNTR, FastAPI.
+Protótipo em parceria com uma pesquisadora de veterinária para estruturar informações de PDFs com processamento local e revisão humana. Os testes usam dados fictícios; não há interpretação clínica.
 
-### [PortMind - Painel de Controle](https://portmind-ai.vercel.app/)
+**Atuação:** estruturação de dados e desenvolvimento do pipeline.<br>
+**Tecnologia:** Python · **Status:** protótipo.
 
-**Problema:** reunir dashboard, mapa, incidentes, alertas e auditoria em uma interface operacional.<br>
-**Meu papel:** fluxo de dados e decisões de visualização.<br>
-**Stack:** React, TypeScript, Fastify, Prisma.
+### PortMind
+
+Projeto de dados e visualização para o contexto portuário. O pipeline simula sinais hidráulicos e os transforma em ocorrências e alertas; o painel reúne mapa, incidentes e auditoria.
+
+**Atuação:** pipeline de dados, detecção de anomalias e decisões de arquitetura e visualização.<br>
+**Tecnologias:** Python, SQL, FastAPI, EPANET/WNTR, React, TypeScript, Fastify e Prisma.<br>
+[Pipeline no portfólio](https://portfolio-novo-psi.vercel.app/#projetos) · [Painel](https://portmind-ai.vercel.app/)
+
+### [Portal do Fornecedor Itaqui](https://portfolio-novo-psi.vercel.app/#projetos)
+
+Plataforma para cadastro de fornecedores locais, desenvolvida no contexto do Jovem Tech.
+
+**Atuação:** Product Owner, responsável por escopo, infraestrutura de deploy e qualidade.<br>
+**Tecnologias:** React, Node.js, Express, PostgreSQL e Prisma.<br>
+Repositório privado. Código e dados não são públicos.
+
+### [Impulso](https://github.com/iag0-queiroz/Impulso)
+
+Conceito de ferramentas para currículos, vagas e entrevistas, criado em dinâmica do Jovem Tech. O repositório contém uma página inicial; o produto permanece em concepção.
 
 ### [Caderno Técnico](https://portfolio-novo-psi.vercel.app/)
 
-**Problema:** apresentar trajetória, projetos e ferramentas em uma identidade própria.<br>
-**Meu papel:** conteúdo, interface, direção visual e responsividade.<br>
-**Stack:** HTML, CSS, JavaScript.
+Meu portfólio, construído em HTML, CSS e JavaScript para reunir trajetória, projetos e ferramentas na estética Cordel Tecnológico.
+
+Outro estudo de interface: [versão anterior do portfólio](https://github.com/iag0-queiroz/Portfolio-Iago-Queiroz).
 
 ## Ferramentas
 
-| Dados | Desenvolvimento | Ambiente |
-| :--- | :--- | :--- |
-| Python · SQL · Pandas · Power BI | JavaScript · React · Node.js · Git | Linux básico |
+**Dados:** Python, SQL, Pandas e Power BI.<br>
+**Desenvolvimento:** JavaScript, React, Node.js e Git.<br>
+**Ambiente:** Linux básico.
 
-## FTC e FRC
+## Robótica competitiva
 
-Experiência em robótica competitiva com programação, estratégia, scouting, liderança técnica e solução de problemas em ambientes físicos.
+Experiência em FTC e FRC com programação, scouting, estratégia e liderança técnica.
 
 ## Contato
 
-[iagosgqueiroz@gmail.com](mailto:iagosgqueiroz@gmail.com) · [Portfólio](https://portfolio-novo-psi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/iago-queir0z) · [GitHub](https://github.com/iag0-queiroz)
+[E-mail](mailto:iagosgqueiroz@gmail.com) · [Portfólio](https://portfolio-novo-psi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/iago-queir0z)
