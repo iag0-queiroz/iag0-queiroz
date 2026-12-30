@@ -40,8 +40,6 @@ Conceito de ferramentas para currículos, vagas e entrevistas, criado em dinâmi
 
 Meu portfólio, construído em HTML, CSS e JavaScript para reunir trajetória, projetos e ferramentas na estética Cordel Tecnológico.
 
-Outro estudo de interface: [versão anterior do portfólio](https://github.com/iag0-queiroz/Portfolio-Iago-Queiroz).
-
 ## Ferramentas
 
 **Dados:** Python, SQL, Pandas e Power BI.<br>
