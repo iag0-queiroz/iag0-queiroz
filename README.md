@@ -3,54 +3,49 @@
   <img alt="Iago Queiroz - Engenharia de Dados" src="./assets/profile-header-light.svg">
 </picture>
 
-Estudante de Ciência da Computação na UFMA, em São Luís.<br>
-Construo projetos de dados com Python, SQL e visualização.<br>
-Da robótica competitiva para decisões feitas a partir de dados.
+**Estudante de Ciência da Computação na UFMA** · São Luís, Maranhão
+
+Construo projetos de dados com Python e SQL.<br>
+Levo a lógica da robótica competitiva para problemas que pedem método, testes e decisões claras.
+
+---
 
 ## Projetos selecionados
 
-### PortMind - Pipeline de Dados
+| | | |
+| :---: | :---: | :---: |
+| [![PortMind Pipeline de Dados](./assets/project-portmind-pipeline.svg)](https://portfolio-novo-psi.vercel.app/#projetos) | [![PortMind Painel de Controle](./assets/project-portmind-panel.svg)](https://portmind-ai.vercel.app/) | [![Caderno Técnico](./assets/project-caderno.svg)](https://portfolio-novo-psi.vercel.app/) |
 
-**Problema:** monitorar sinais hidráulicos simulados e transformar o histórico em ocorrências e alertas.
+**PORTMIND PIPELINE**
 
-**Meu papel:** desenvolvi o pipeline, a telemetria simulada e a detecção de anomalias.
+Problema: transformar sinais hidráulicos simulados em ocorrências e alertas.<br>
+Meu papel: pipeline, telemetria simulada e detecção de anomalias.<br>
+Stack: Python, SQL, EPANET/WNTR, FastAPI.
 
-**Stack:** Python, SQL, EPANET/WNTR e FastAPI.
+**PORTMIND PAINEL**
 
-[Ver no portfólio](https://portfolio-novo-psi.vercel.app/#projetos)
+Problema: reunir dashboard, mapa, incidentes, alertas e auditoria em uma interface operacional.<br>
+Meu papel: fluxo de dados e decisões de visualização.<br>
+Stack: React, TypeScript, Fastify, Prisma.
 
-### PortMind - Painel de Controle
+**CADERNO TÉCNICO**
 
-**Problema:** reunir dashboard, mapa, incidentes, alertas e auditoria em uma interface operacional.
+Problema: apresentar trajetória, projetos e ferramentas em uma identidade própria.<br>
+Meu papel: conteúdo, interface, direção visual e responsividade.<br>
+Stack: HTML, CSS, JavaScript.
 
-**Meu papel:** participei da arquitetura do fluxo de dados e das decisões de visualização.
+---
 
-**Stack:** React, TypeScript, Fastify e Prisma.
+## Caixa de ferramentas
 
-[Abrir o painel](https://portmind-ai.vercel.app/)
+| DADOS | DESENVOLVIMENTO | AMBIENTE |
+| :--- | :--- | :--- |
+| Python · SQL · Pandas · Power BI | JavaScript · React · Node.js · Git | Linux básico |
 
-### Caderno Técnico
+## FTC + FRC
 
-**Problema:** apresentar trajetória, projetos e ferramentas em uma identidade própria e consistente.
+Programação, estratégia, scouting, liderança técnica e solução de problemas em ambientes físicos.
 
-**Meu papel:** conteúdo, interface, direção visual e adaptação responsiva.
+---
 
-**Stack:** HTML, CSS e JavaScript.
-
-[Conhecer o portfólio](https://portfolio-novo-psi.vercel.app/)
-
-## Competências
-
-**Dados:** Python, SQL, Pandas e Power BI.
-
-**Desenvolvimento:** JavaScript, React, Node.js e Git.
-
-**Ambiente:** Linux básico.
-
-## Diferencial
-
-Experiência em FTC e FRC com programação, estratégia, scouting, liderança técnica e resolução de problemas em ambientes físicos.
-
-## Contato
-
-[iagosgqueiroz@gmail.com](mailto:iagosgqueiroz@gmail.com) · [Portfólio](https://portfolio-novo-psi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/iago-queir0z)
+[E-mail](mailto:iagosgqueiroz@gmail.com) · [Portfólio](https://portfolio-novo-psi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/iago-queir0z) · [GitHub](https://github.com/iag0-queiroz)
