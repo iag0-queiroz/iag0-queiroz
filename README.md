@@ -4,55 +4,53 @@
 </picture>
 
 Estudante de Ciência da Computação na UFMA, em São Luís.<br>
-Construo projetos de Engenharia de Dados com Python e SQL.<br>
-Transito da robótica competitiva para sistemas que transformam dados em decisões.
+Construo projetos de dados com Python, SQL e visualização.<br>
+Da robótica competitiva para decisões feitas a partir de dados.
 
-## Projetos em destaque
+## Projetos selecionados
 
 ### PortMind - Pipeline de Dados
 
-Digital Twin para acompanhar sinais simulados do Porto do Itaqui e transformar histórico em ocorrências e alertas.
+**Problema:** monitorar sinais hidráulicos simulados e transformar o histórico em ocorrências e alertas.
 
-**Problema:** Monitorar sinais hidráulicos e transformar dados históricos em ocorrências e alertas.
+**Meu papel:** desenvolvi o pipeline, a telemetria simulada e a detecção de anomalias.
 
-**Meu papel:** Desenvolvimento do pipeline de dados e da detecção de anomalias.
+**Stack:** Python, SQL, EPANET/WNTR e FastAPI.
 
-**Stack:** Python, SQL, EPANET/WNTR, FastAPI.
-
-[Acesso pelo portfólio](https://portfolio-novo-psi.vercel.app/#projetos)
+[Ver no portfólio](https://portfolio-novo-psi.vercel.app/#projetos)
 
 ### PortMind - Painel de Controle
 
-Painel web para reunir dashboard, mapa, incidentes, alertas e auditoria em um centro de comando operacional.
+**Problema:** reunir dashboard, mapa, incidentes, alertas e auditoria em uma interface operacional.
 
-**Problema:** Disponibilizar dashboard, mapa, incidentes, alertas e auditoria em um centro de comando operacional.
+**Meu papel:** participei da arquitetura do fluxo de dados e das decisões de visualização.
 
-**Meu papel:** Arquitetura do fluxo de dados e decisões de projeto da visualização.
+**Stack:** React, TypeScript, Fastify e Prisma.
 
-**Stack:** React, TypeScript, Fastify, Prisma.
+[Abrir o painel](https://portmind-ai.vercel.app/)
 
-[Acessar painel](https://portmind-ai.vercel.app/)
+### Caderno Técnico
 
-### Portfólio - Caderno Técnico
+**Problema:** apresentar trajetória, projetos e ferramentas em uma identidade própria e consistente.
 
-Portfólio responsivo em português com identidade própria, inspirada em cordel e xilogravura.
+**Meu papel:** conteúdo, interface, direção visual e adaptação responsiva.
 
-**Problema:** Apresentar minha trajetória, projetos e ferramentas em uma identidade visual própria.
+**Stack:** HTML, CSS e JavaScript.
 
-**Meu papel:** Estruturação do conteúdo, interface e experiência visual.
+[Conhecer o portfólio](https://portfolio-novo-psi.vercel.app/)
 
-**Stack:** HTML, CSS, JavaScript.
+## Competências
 
-[Ver portfólio](https://portfolio-novo-psi.vercel.app/)
+**Dados:** Python, SQL, Pandas e Power BI.
 
-## Stack
+**Desenvolvimento:** JavaScript, React, Node.js e Git.
 
-`Python` `SQL` `Pandas` `Power BI` `JavaScript` `React` `Node.js` `Git` `Linux` (básico)
+**Ambiente:** Linux básico.
 
-## Robótica competitiva
+## Diferencial
 
-Diferencial em FTC e FRC, com experiência em programação, estratégia, scouting, liderança técnica e solução de problemas em ambientes físicos.
+Experiência em FTC e FRC com programação, estratégia, scouting, liderança técnica e resolução de problemas em ambientes físicos.
 
 ## Contato
 
-[iagosgqueiroz@gmail.com](mailto:iagosgqueiroz@gmail.com) · [Portfólio](https://portfolio-novo-psi.vercel.app/)
+[iagosgqueiroz@gmail.com](mailto:iagosgqueiroz@gmail.com) · [Portfólio](https://portfolio-novo-psi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/iago-queir0z)
