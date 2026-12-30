@@ -2,7 +2,12 @@
   <title id="title">Iago Queiroz - Engenharia de Dados</title>
   <desc id="desc">Cabeçalho escuro em tinta e papel com acentos verdes e lagarto em xilogravura.</desc>
   <rect width="900" height="180" fill="#181713"/>
-  <rect x="18" y="18" width="864" height="144" fill="none" stroke="#F1E4C8" stroke-width="4"/>
+  <defs>
+    <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#F1E4C8" stroke-width="2" opacity=".12"/>
+    </pattern>
+  </defs>
+  <rect x="18" y="18" width="864" height="144" fill="url(#hatch)" stroke="#F1E4C8" stroke-width="4"/>
   <path d="M18 58H882" stroke="#769B45" stroke-width="8" stroke-dasharray="4 7"/>
   <text x="66" y="112" fill="#F1E4C8" font-family="Georgia, serif" font-size="56" font-weight="700">IAGO QUEIROZ</text>
   <text x="68" y="145" fill="#C3D65A" font-family="Courier New, monospace" font-size="16" font-weight="700">ENGENHARIA DE DADOS · FTC · FRC</text>
